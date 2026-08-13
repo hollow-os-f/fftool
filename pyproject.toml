@@ -1,0 +1,20 @@
+[project]
+name = "fftool"
+version = "0.1.0"
+description = "ffmpeg 二次封装:转码/压缩、裁剪/合并、音频、GIF/截图"
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = [
+    "typer[all]>=0.9.0",   # typer + 富终端(彩色帮助、自动补全)
+]
+
+[project.scripts]
+fftool = "fftool.cli:app"   # 安装后全局可用 fftool 命令
+
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["fftool*"]

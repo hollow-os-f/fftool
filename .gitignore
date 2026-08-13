@@ -1,0 +1,51 @@
+# ===== Python =====
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# 打包/构建产物
+build/
+dist/
+*.egg-info/
+*.egg
+.eggs/
+pip-wheel-metadata/
+
+# editable 安装信息
+*.egg-link
+
+# 虚拟环境
+.venv/
+venv/
+env/
+ENV/
+
+# 测试/覆盖率
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+.mypy_cache/
+.ruff_cache/
+
+# ===== 编辑器/IDE =====
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# ===== 操作系统 =====
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ===== fftool 运行产物(测试/临时文件) =====
+# 两遍编码的临时日志与调色板
+*.log
+*.log-*.log
+*.log.mbtree
+*.palette.png
+*.concat.txt
